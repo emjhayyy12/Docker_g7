@@ -1,0 +1,28 @@
+OFFICIAL REVISION - ADDED FEATURES
+
+Update Name:
+Timeslot Auto-Disable Feature
+
+Added Feature:
+1. One user per timeslot per selected date only.
+2. When a customer books a timeslot, that same timeslot is automatically disabled/unavailable for other users on the same date.
+3. The same time can still be used on another date.
+   Example:
+   - May 03, 9:00 AM = already booked, disabled
+   - May 04, 9:00 AM = still available
+4. User booking page now checks the selected date and disables taken timeslots automatically.
+5. Admin appointment/reschedule page also disables taken timeslots automatically.
+6. Cancelled or rejected appointments do not block the timeslot, so the slot becomes available again.
+7. Existing appointment, payment, order, and admin codes remain unchanged except for the timeslot availability logic.
+
+Database Status:
+No new database table is required for this update.
+The system uses the existing appointments data to check if the selected date and timeslot is already taken.
+
+Updated Main Files:
+- appointments.php
+- admin/appointments.php
+
+Instruction:
+Import the included database.sql if setting up fresh.
+Then place the GTLIGHTS.G7 folder inside htdocs and run it using XAMPP.

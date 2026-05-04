@@ -1,0 +1,13 @@
+OFFICIAL REVISION - CLEAN APPOINTMENT HISTORY STYLE UPDATE
+
+Additional feature/update applied:
+1. Redesigned My Appointment History into a cleaner and neater card-style layout.
+2. Added improved spacing, rounded cards, soft shadow, hover effect, and modern alignment.
+3. Improved appointment details grouping: booking code/staff, service/notes, date/time, payment, status, and actions.
+4. Kept the confirmed-timeslot rule: a timeslot becomes unavailable only when the admin confirms/approves/reschedules an appointment.
+5. Pending or awaiting-payment appointments do not block the timeslot yet.
+6. The database was not changed for this style update because the existing database already supports the feature.
+7. PHP syntax check passed for appointments.php.
+
+Main updated file:
+- appointments.php

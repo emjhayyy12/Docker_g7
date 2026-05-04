@@ -1,0 +1,13 @@
+OFFICIAL REVISION - ORDER DETAILS BUTTON AND TIMELINE UPDATE
+
+Added/Updated Features:
+1. Updated the Order Details page button layout.
+2. Removed View Receipt from the Order Details top action buttons because receipt access is already available from the My Orders action area.
+3. Removed Refund from the Order Details top action buttons because the refund option is already available from the My Orders action area.
+4. Removed Message Admin from the Order Details top action buttons because messaging is already available from the My Orders action area.
+5. Kept the important Order Details buttons only: Track Order, Print Receipt, Order Received, Cancel if allowed, and receipt availability notice.
+6. Repositioned the Order Status progress timeline so the Order Placed label appears on top, while the remaining steps stay neatly aligned below the progress line.
+7. Preserved the rest of the existing code, database, order tracking details, receipt, package/order information, recipient details, and ordered products section.
+
+Database Update:
+No database update required for this revision.

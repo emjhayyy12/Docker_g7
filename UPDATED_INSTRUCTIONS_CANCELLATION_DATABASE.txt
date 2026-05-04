@@ -1,0 +1,18 @@
+GT LIGHTS G7 - FULL WEBSITE UPDATED WITH ORDER CANCELLATION DATABASE FIX
+
+Included fix:
+- orders.cancellation_reason is included in database.sql.
+- config/database.php auto-checks and adds missing cancellation columns for old databases.
+- MIGRATION_ADD_CANCELLATION_REASON_FIELD.sql is included for manual database update.
+
+Clean install:
+1. Create database: gtlights_g7_db
+2. Import database.sql
+3. Open the website in XAMPP.
+
+Existing database:
+1. Open phpMyAdmin.
+2. Select your current database.
+3. Run MIGRATION_ADD_CANCELLATION_REASON_FIELD.sql.
+
+This fixes: Unknown column 'cancellation_reason' in 'field list'.

@@ -1,0 +1,19 @@
+OFFICIAL REVISION - TIMESLOT AUTO DISABLE UPDATE
+
+Added logic:
+1. Appointment timeslots are checked by selected date.
+2. If one active customer already booked a date + time, that time becomes disabled for the same date only.
+3. The same time can still be used on another date.
+4. Cancelled and rejected appointments free the slot again.
+5. User booking form now automatically labels unavailable slots as "Already booked".
+6. Admin reschedule form also disables taken slots for the selected date.
+7. Backend validation remains active, so even if JavaScript is bypassed, duplicate booking is still blocked.
+
+Updated files:
+- appointments.php
+- admin/appointments.php
+- appointment_slots.php
+- TIMESLOT_AUTO_DISABLE_UPDATE.txt
+
+Database update:
+- No database table update is required for this feature because appointments already store appointment_date, appointment_time, and status.

@@ -1,0 +1,51 @@
+GT LIGHTS G7 - PRODUCTION-LEVEL UPDATE PACKAGE
+
+IMPORTANT: This ZIP is a full website package. Import database.sql for a clean setup.
+If you already have an old database, run MIGRATION_PRODUCTION_LEVEL_SECURITY_ANALYTICS.sql.
+
+ADDED SECURITY FEATURES
+1. Password hashing with password_hash/password_verify.
+2. CSRF protection using session token on forms.
+3. Prepared statements for database queries.
+4. Input cleaning through clean_text() and escaping through e().
+5. Secure file upload validation for images/PDF proof files.
+6. Login attempt limit table.
+
+ADDED SYSTEM STABILITY FEATURES
+1. Auto-migration inside config/database.php for missing columns/tables.
+2. system_logs table for error/system logs.
+3. audit_logs table for traceable admin/user actions.
+4. Central helper functions: log_system_event(), audit_action(), require_role(), upload_secure_file().
+
+ADDED ADMIN FEATURES
+1. Analytics dashboard: admin/analytics.php.
+2. Audit logs viewer: admin/audit_logs.php.
+3. Refund management: admin/refunds.php.
+4. Role permissions table for admin/staff/user separation.
+
+ADDED ORDER MANAGEMENT FEATURES
+1. Refund records created after cancellation.
+2. refund_status column on orders.
+3. delivery_tracking table.
+4. tracking_number and courier_name columns for delivery tracking.
+5. shipping_fee() helper for proper shipping calculation.
+
+ADDED MESSAGING FEATURES
+1. fetch_order_messages.php for live-like chat polling.
+2. fetch_unread_counts.php for unread notification/message counters.
+3. read_at column on order_messages.
+
+SETUP STEPS
+1. Extract the ZIP into xampp/htdocs.
+2. Open phpMyAdmin.
+3. Create database: gtlights_g7_db.
+4. Import database.sql.
+5. Open http://localhost/GTLIGHTS.G7
+
+DEFAULT ACCOUNTS
+Admin: admin@gtlights.com
+User: user@gtlights.com
+Password for both sample accounts: password123
+
+NOTE
+This package uses manual payment validation for GCash/Maya/Bank/Card references. Real GCash/Maya/Card gateway requires official merchant API credentials.

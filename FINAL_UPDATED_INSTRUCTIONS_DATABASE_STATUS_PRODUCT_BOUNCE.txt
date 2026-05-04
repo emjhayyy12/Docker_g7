@@ -1,0 +1,33 @@
+GT LIGHTS G7 - FINAL UPDATED FULL WEBSITE
+
+Latest updates included:
+1. Order status dropdown is matched with the customer order tracker.
+   Supported normal statuses:
+   - Order Placed
+   - Seller is Preparing to Ship Your Order
+   - Shipped
+   - Out for Delivery
+   - Delivered
+
+2. Cancelled is NOT part of the normal admin delivery flow.
+   Cancelled indicator appears only when the customer cancels an order.
+   Cancellation reason and cancelled date are saved in the database.
+
+3. Product cards now include a professional hover/bounce effect when the mouse taps/hovers the product.
+
+4. Database is included and updated:
+   - database.sql for clean installation
+   - migration files for existing database updates
+   - status field supports the full status names
+   - cancellation_reason and cancelled_at fields are included
+
+Recommended setup:
+1. Extract this ZIP.
+2. Copy the GTLIGHTS.G7 folder to C:/xampp/htdocs/
+3. Open phpMyAdmin.
+4. For clean setup, delete the old database and import database.sql.
+5. If keeping existing data, run the included migration SQL files first.
+6. Open http://localhost/GTLIGHTS.G7/
+
+Important:
+For the most accurate result, use the included database.sql with a clean database import.

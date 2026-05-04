@@ -1,0 +1,27 @@
+GT Lights Update - Matched Order Status + Product Hover Effect
+
+Updated features:
+1. Order tracking display now matches the admin order status dropdown:
+   - Order Placed
+   - Seller is Preparing to Ship Your Order / Seller is Preparing
+   - Shipped
+   - Out for Delivery
+   - Delivered
+
+2. Cancelled is not part of the normal order tracker.
+   It only appears as a separate cancelled indicator when the customer cancels the order.
+
+3. Product cards now have a professional hover/bounce effect:
+   - slight lift
+   - smooth bounce animation
+   - stronger shadow on hover
+   - tap/active press effect
+
+Database:
+- Full database.sql is included.
+- No new table is required for the hover effect.
+- Existing cancellation/order status fields remain included.
+
+Recommended setup:
+- For a clean setup, import database.sql into a fresh database.
+- For an existing database, run the included migration files if needed.

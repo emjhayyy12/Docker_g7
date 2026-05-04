@@ -1,0 +1,17 @@
+IMPORTANT DATABASE NOTICE
+
+This package has an updated database.sql that already includes appointment payment columns: payment_status, payment_required, payment_method, payment_reference, deposit_amount, service_fee, and invoice_no.
+
+Fresh installation:
+1. Open phpMyAdmin.
+2. Import database.sql.
+3. The SQL file drops and recreates tables so the schema is clean and aligned with the PHP code.
+
+Existing installation with old data:
+1. Back up your database first.
+2. Run MIGRATION_FIX_APPOINTMENT_PAYMENT_COLUMNS.sql in phpMyAdmin.
+3. This adds missing appointment payment columns without deleting existing records.
+
+Default login:
+Admin: admin@gtlights.com / admin123
+User: user@gtlights.com / user123

@@ -1,0 +1,8 @@
+Checked updated role restriction files with PHP lint:
+- add_to_cart.php: No syntax errors detected
+- cart.php: No syntax errors detected
+- checkout.php: No syntax errors detected
+- product.php: No syntax errors detected
+- product_popup.php: No syntax errors detected
+- includes/functions.php: No syntax errors detected
+- includes/header.php: No syntax errors detected

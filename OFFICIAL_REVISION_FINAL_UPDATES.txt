@@ -1,0 +1,25 @@
+OFFICIAL REVISION - FINAL UPDATES
+
+1. ORDER STATUS TIMELINE FIX
+- Restored the horizontal order status progress line to start from Order Placed.
+- Final progress order is now:
+  Order Placed → Seller is Preparing → Shipped → Out for Delivery → Delivered.
+
+2. ORDER DETAILS PAGE BUTTON CLEANUP
+- Removed the Order Received button from the Order Details / tracking page.
+- Kept Message Admin and Print Receipt buttons.
+- This avoids duplicate actions and keeps the tracking page clean.
+
+3. REORDER FEATURE
+- Added a Reorder button for delivered orders in My Orders.
+- When clicked, the system automatically adds the same ordered products and quantities back to the cart/checkout flow.
+- The system checks product availability before adding items.
+- Products that are inactive or out of stock are skipped safely with a user-friendly message.
+
+4. DATABASE STATUS
+- No new database table is required for this update.
+- Existing orders and order_items tables are used for the reorder feature.
+
+5. ERROR PREVENTION
+- Reorder validates order ownership, product availability, and stock quantity.
+- Invalid or unauthorized reorder attempts are blocked and redirected safely.

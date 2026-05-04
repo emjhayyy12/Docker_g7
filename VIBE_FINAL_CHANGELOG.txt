@@ -1,0 +1,26 @@
+FINAL VIBE CODING UPDATE
+
+Updated user My Orders page:
+- Action buttons now show only Track Order, Cancel Order, Order Received, and Refund.
+- Refund and Order Received appear only when order status is Delivered/Completed.
+- Order Received opens the product review/feedback page directly.
+
+Updated Track Order / Order Status page:
+- Buttons on this page are only Print Receipt and Message Admin.
+- Print Receipt appears only when the order is Delivered/Completed.
+- Tracking details are now vertical and descending, with latest progress first.
+- Tracking details show time and description only, without extra title labels.
+- Package/order details and recipient details remain visible.
+
+Added refund request page:
+- Users can request refunds after delivery only.
+- Refund requests are saved in the existing refunds table and admin can manage them in admin/refunds.php.
+
+Updated appointment scheduling:
+- When admin approves/confirms/completes a specific date and time, that slot is removed/disabled from the user appointment form.
+- Admin cannot approve another appointment if the same approved date/time is already used.
+- Other existing appointment code remains unchanged.
+
+Database update:
+- database.sql was updated to remove the old unique appointment slot restriction and replace it with a normal schedule/status index.
+- Run MIGRATION_VIBE_FINAL_ORDER_APPOINTMENT_UPDATE.sql on an existing database.

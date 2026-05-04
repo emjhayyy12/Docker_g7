@@ -1,0 +1,15 @@
+GT Lights Update: Delivered Receipt + Order Conversation
+
+Added features:
+1. Receipt printing is now available only when an order status is Delivered or Completed.
+2. Before delivery, customer sees a disabled notice: Receipt available after delivery.
+3. Customer can message admin from My Orders and Order Details.
+4. Admin can open the order conversation from Order Management.
+5. Conversation supports text messages and optional proof/image/PDF attachment upload.
+6. Admin and customer notifications are created when a new order message is sent.
+7. Updated database.sql includes the new order_messages table.
+8. Migration file included: MIGRATION_FIX_ORDER_CHAT_RECEIPT.sql for existing databases.
+
+Important setup:
+- For clean setup, import database.sql.
+- For existing database, run MIGRATION_FIX_ORDER_CHAT_RECEIPT.sql in phpMyAdmin.

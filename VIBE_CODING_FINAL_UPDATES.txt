@@ -1,0 +1,16 @@
+VIBE CODING FINAL UPDATES
+
+Added / updated features:
+1. Shopee-style order tracking page with horizontal progress tracker and vertical time + description tracking details.
+2. Order interface now includes Cancel, Track Order, Refund, and Order Received / Review actions.
+3. Print Receipt remains available only when an order is marked Delivered. Before delivery, receipt printing is hidden/disabled.
+4. User refund request page added. Customers can request a refund only after delivery and must select a reason. Admin can approve/reject/refund in Refund Management.
+5. Order Received page added for product review/feedback after delivery.
+6. Appointment quota updated to maximum 2 persons per timeslot. Fully booked timeslots are blocked by validation.
+7. Database updated with reschedule_requests table and sample delivery tracking structure.
+
+Setup:
+1. Import database.sql into phpMyAdmin.
+2. Place the GTLIGHTS.G7 folder inside htdocs.
+3. Open http://localhost/GTLIGHTS.G7/
+4. Sample accounts remain the same as the original project.

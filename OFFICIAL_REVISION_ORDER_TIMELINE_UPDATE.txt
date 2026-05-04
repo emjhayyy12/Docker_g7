@@ -1,0 +1,11 @@
+OFFICIAL REVISION - ORDER DETAILS UPDATE
+
+Added / Updated Features:
+1. Reordered the order status progress display so the first visible status is Delivered, followed by Out for Delivery, Shipped, Seller is Preparing, and Order Placed.
+2. Updated the tracking details list to show the latest order progress first, making Delivered appear at the top when the order is already delivered.
+3. Removed duplicate action buttons from the Order Details page: View Receipt, Refund, and Message Admin.
+4. Kept essential Order Details actions only: Track Order, Print Receipt, Order Received, and Cancel when applicable.
+5. Preserved the rest of the existing system code and database structure.
+
+Database Update:
+No database update is required for this revision.

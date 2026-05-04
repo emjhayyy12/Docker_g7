@@ -1,0 +1,28 @@
+GT LIGHTS BOOKING APPOINTMENT SYSTEM - FEATURES ADDED
+
+User Side:
+- Date picker with minimum date today.
+- Time slot dropdown for fixed available appointment hours.
+- Service/reason dropdown: consultation, product demo, installation, repair, warranty follow-up, and other.
+- Customer contact form with phone number and optional notes.
+- Preferred staff selection / auto assign.
+- Automatic unique booking reference code, example: APT-20260429-001.
+- Double-booking prevention: unavailable slots cannot be reused while active.
+- Appointment status tracking: Pending, Confirmed, Rescheduled, Completed, Cancelled, Rejected.
+- Customer can cancel active appointments.
+- Customer can submit rating/feedback after completed appointments.
+- Confirmation notification saved in the system.
+
+Admin Side:
+- Appointment dashboard with count cards for Pending, Confirmed, Completed, Cancelled/Rejected.
+- Complete appointment table showing booking ID, customer info, service, schedule, notes, staff, and status.
+- Search by booking ID, customer name, or email.
+- Filter by service type and appointment status.
+- Admin can confirm, reject, complete, cancel, or reschedule appointments.
+- Admin can assign/change staff and add admin notes.
+- User receives notification when appointment status is updated.
+- Email notification simulation is saved in logs/mail_notifications.log for local XAMPP testing.
+
+Database Updates:
+- appointments table upgraded with appointment_code, service_type, customer_name, customer_email, customer_phone, staff_name, admin_notes, rating, feedback, and updated_at.
+- Existing login, product, cart, checkout, order tracking, profile upload, notification, and inventory features remain included.

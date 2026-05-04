@@ -1,0 +1,44 @@
+OFFICIAL REVISION - ALL ADDITIONAL FEATURES
+
+1. Appointment Timeslot Auto-Disable
+- A timeslot is automatically disabled once it is already taken by one user on the same date.
+- The same time can still be used on a different date.
+- Cancelled or rejected appointments can free the slot again.
+
+2. Clean Appointment History UI
+- Appointment history was redesigned into a cleaner and more organized layout.
+- Details are easier to read with better spacing, alignment, and status badges.
+
+3. Appointment Management Ongoing/History Filter
+- Appointment Management shows ongoing/active appointments by default.
+- Old appointments can be searched using month and year filters.
+
+4. Order Tracking Timeline
+- Timeline order was updated to show: Delivered, Out for Delivery, Shipped, Seller is Preparing, Order Placed.
+- Tracking details are shown in a clean vertical layout.
+
+5. Order Details Page Actions
+- Track Order button was removed from the Order Details page because the user is already inside the tracking page.
+- Message Admin button was brought back on the Order Details page.
+- Print Receipt and Order Received buttons remain available.
+
+6. My Orders Action Buttons
+- Action buttons were cleaned and organized with a main action button plus a More dropdown.
+- Review button was removed.
+- Order Received button now redirects directly to the review/feedback page.
+- Message Admin was removed from the My Orders dropdown because it is already available inside Track Order / Order Details.
+- Refund Request remains available only when applicable.
+
+7. Message Admin Fix
+- Message Admin link remains available in the Order Details / Track Order page.
+- The link uses the correct order chat route to prevent errors when clicked.
+
+8. UI Cleanliness Improvements
+- Reduced duplicate buttons.
+- Improved action button spacing.
+- Kept the interface cleaner, easier to use, and more professional.
+
+
+9. APPOINTMENT HISTORY HEADER CLEANUP
+- Removed the "Clean Card View" label from My Appointment History for a cleaner interface.
+- No database changes required.

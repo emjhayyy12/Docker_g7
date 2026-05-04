@@ -1,0 +1,7 @@
+OFFICIAL REVISION - ALL ORDERS LABEL UPDATE
+
+Additional Feature Applied:
+- Renamed the My Orders tab label from "Archived" to "All Orders".
+- Kept the existing Active Orders tab unchanged.
+- The All Orders tab still uses the same order history/archive function, but the label is cleaner and easier for users to understand.
+- No database update is needed for this label-only UI change.

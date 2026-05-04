@@ -1,0 +1,50 @@
+GT LIGHTS G7 - FINAL FULL WEBSITE WITH APPOINTMENT PAYMENT FEATURES
+
+This package includes the whole GT Lights website and the updated database.
+
+ADDED / CONFIRMED APPOINTMENT FEATURES:
+1. Free appointment services
+   - Initial lighting demo
+   - Site visit
+   - Maintenance check
+   - Warranty claim
+   - These bookings do not require payment.
+
+2. Paid appointment services
+   - Installation service
+   - Professional consultation
+   - Events / workshops
+   - Priority / VIP booking
+   - These bookings require payment before final confirmation.
+
+3. Payment fields in the database
+   - payment_required
+   - service_fee
+   - deposit_amount
+   - payment_status
+   - payment_method
+   - payment_reference
+   - invoice_no
+
+4. Supported payment methods
+   - GCash
+   - PayMaya
+   - Credit/Debit Card
+   - Bank Transfer
+   - Cash
+
+5. Admin-side appointment management
+   - View paid/unpaid appointments
+   - Validate payment reference
+   - Mark appointment as Paid, Unpaid, or Partial
+   - Confirm, reject, complete, cancel, or reschedule appointments
+   - View invoice number and deposit amount
+
+6. Booking confirmation rules
+   - Free appointments can be submitted without payment.
+   - Paid appointments stay Awaiting Payment / Pending until payment is submitted and validated.
+   - Admin can confirm appointment after payment validation.
+
+IMPORTANT SETUP NOTE:
+For best results, delete the old database first and import the new database.sql included in this ZIP.
+If you already have data and do not want to delete it, run MIGRATION_FIX_APPOINTMENT_PAYMENT_COLUMNS.sql in phpMyAdmin.

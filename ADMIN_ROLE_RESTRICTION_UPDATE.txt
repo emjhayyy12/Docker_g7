@@ -1,0 +1,32 @@
+ADMIN ROLE RESTRICTION UPDATE
+
+Professional role separation has been applied.
+
+Admin accounts can now only do admin work:
+- Admin dashboard
+- Manage products/inventory
+- View and update orders
+- Manage appointments and appointment payments
+- View notifications
+- Reply to customer order conversations/messages
+- Review stock status and reports
+
+Admin accounts are restricted from customer cart workflows:
+- Cart icon is hidden for admin users
+- Admin cannot access cart.php
+- Admin cannot access checkout.php
+- Admin cannot submit add_to_cart.php
+- Add to Cart / Pre-order buttons are replaced with Manage Product for admin users
+- If an admin tries to access cart/checkout directly, the cart is cleared and the admin is redirected to the admin dashboard with a warning.
+
+Customer accounts still have normal access to:
+- Shop
+- Cart
+- Selective checkout
+- My Orders
+- Order messages
+- Appointment booking
+
+Database note:
+- No new table is required for this feature because the existing users.role field already separates admin and customer/user accounts.
+- The included database.sql remains the complete updated database for all previous features.

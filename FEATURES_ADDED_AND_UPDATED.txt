@@ -1,0 +1,42 @@
+GT LIGHTS G7 - WHOLE WEBSITE FEATURES INCLUDED
+
+CORE WEBSITE:
+- Responsive public product website
+- Login and registration
+- Admin and user roles
+- Centered login page with Login button
+- Profile picture upload for users/admin
+- Product catalog
+- Cart system
+- Selective checkout where users choose which cart items to checkout
+- Product images shown in cart, checkout, order details, and receipt
+- Order code feature like GTZNA22-260429-XXXXXX
+- Order details with customer, quantity, price, subtotal, and total
+- Admin dashboard
+- Inventory monitoring: In Stock, Low Stock, Out of Stock
+- Month filter January to December
+- Year filter starting 2010 up to future years
+- Notifications for orders and appointments
+- Printable order receipt
+
+BOOKING/APPOINTMENT SYSTEM:
+- Date and time picker
+- Service/reason selection
+- Customer information from logged-in user
+- Booking ID like APT-20260429-001
+- Prevent double booking
+- Admin appointment dashboard
+- Admin approve/reject/reschedule/complete/cancel controls
+- Search and filter appointments
+- Customer cancel option
+- Customer feedback after completed appointment
+
+NEW PAYMENT FEATURES FOR APPOINTMENTS:
+- Free appointment services do not require payment
+- Paid appointment services require deposit/payment reference
+- Payment methods available: GCash, PayMaya, Credit/Debit Card, Bank Transfer
+- Invoice number generation for paid bookings
+- Appointment payment status: Not Required, Unpaid, Partial, Paid, Refunded
+- Admin can validate appointment payment
+- Paid appointment confirms only after payment validation
+- Database updated with appointment payment fields and appointment_payments table

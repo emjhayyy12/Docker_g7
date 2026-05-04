@@ -1,0 +1,35 @@
+OFFICIAL REVISION - ALL ADDITIONAL FEATURES INCLUDED
+
+1. Appointment Timeslot Auto Disable
+- One customer can take one exact timeslot per selected date.
+- The same time can still be used on a different date.
+- Cancelled or rejected appointments can free the slot again.
+
+2. Clean My Appointment History UI
+- Appointment history is redesigned to be cleaner and more readable.
+- Booking details, service, schedule, payment, and status are organized neatly.
+
+3. Appointment Management Ongoing / History Filter
+- Ongoing appointments are shown by default.
+- Old appointments can be searched by month and year.
+
+4. Order Tracking Timeline
+- Timeline order is shown as: Delivered, Out for Delivery, Shipped, Seller is Preparing, Order Placed.
+- Tracking details are displayed in descending order.
+
+5. Order Details Page Button Update
+- Track Order button was removed from the order details page because the user is already inside the tracking/details page.
+- Message Admin button was added back.
+- Print Receipt and Order Received buttons remain.
+
+6. My Orders Action Update
+- Message button was replaced with Order Received.
+- Review button was removed.
+- Clicking Order Received redirects the customer directly to the review/feedback page.
+- Refund remains available for delivered orders.
+- Cancel remains available for cancellable orders.
+
+7. UI Cleanup
+- Duplicate actions were reduced.
+- Buttons are more organized and easier to understand.
+- The interface is cleaner and more professional.

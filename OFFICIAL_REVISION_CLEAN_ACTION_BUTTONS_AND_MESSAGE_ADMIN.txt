@@ -1,0 +1,29 @@
+OFFICIAL REVISION - CLEAN ACTION BUTTONS AND MESSAGE ADMIN UPDATE
+
+Additional features added:
+
+1. My Orders Action Button Cleanup
+- Reorganized the Action column to look cleaner and more professional.
+- Added one main action button per order for faster use.
+- Added a compact More Actions dropdown to reduce button clutter.
+
+2. Delivered Order Action Logic
+- Delivered orders now show Order Received as the main action button.
+- Clicking Order Received redirects directly to the order received/review flow.
+- Refund Request is moved inside the More Actions dropdown.
+
+3. Active/Pending Order Action Logic
+- Active orders show Track Order as the main action button.
+- Cancel Order is still available, but placed neatly inside More Actions when applicable.
+
+4. Message Admin Fix
+- Message Admin is available inside the More Actions dropdown.
+- The link now uses order_chat.php?order_id=ORDER_ID to avoid missing order errors.
+- order_chat.php was updated to also accept id as a fallback for compatibility with older links.
+
+5. UI Improvements
+- Added consistent button sizes, spacing, rounded corners, and dropdown styling.
+- Improved mobile responsiveness for the action buttons.
+
+Database update:
+- No database update required.

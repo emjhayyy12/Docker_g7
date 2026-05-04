@@ -1,0 +1,14 @@
+OFFICIAL REVISION - APPOINTMENT HISTORY UI UPDATE
+
+Added Feature:
+- Redesigned the My Appointment History section into a cleaner card-style layout.
+- Removed the crowded table appearance to make the appointment history easier to read.
+- Organized each appointment into clear sections: booking details, service details, date/time, payment, status, and actions.
+- Improved spacing, alignment, rounded corners, and subtle shadows for a more professional dashboard look.
+- Formatted the appointment date into a more readable style.
+- Kept the existing appointment logic, payment reference submission, cancellation, feedback, and timeslot auto-disable feature unchanged.
+- No database update is required for this UI improvement.
+
+Important:
+- This update only improves the appearance and readability of the appointment history area.
+- The previous added feature remains active: one customer can take one timeslot per selected day, and the same time remains available on other dates.

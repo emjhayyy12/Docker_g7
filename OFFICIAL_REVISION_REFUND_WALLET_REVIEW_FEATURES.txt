@@ -1,0 +1,32 @@
+OFFICIAL REVISION - ADDED FEATURES
+
+1. MY ORDERS ACTION UPDATE
+- Added "Order Complete / Add Review" option for delivered orders.
+- Clicking the option opens the order review page directly.
+- Customers can submit product reviews from the delivered order.
+- Reorder feature remains available for delivered orders.
+
+2. REFUND NOTIFICATION FIX
+- Fixed refund notification routing.
+- Admin refund notification now opens the Refund Management page correctly.
+- Refund notifications can open details without looping back to the notifications page.
+
+3. E-WALLET REFUND FEATURE
+- Added customer e-wallet database support.
+- Added wallet transaction history database support.
+- When admin sets a refund request to "Refunded", the refund amount is automatically credited to the customer's e-wallet.
+- Customer receives a notification after the refund is credited.
+- Customer can view e-wallet balance and wallet transactions in Profile.
+
+4. DATABASE UPDATE
+- Added order_id support in reviews for order-based reviews.
+- Added refunded_to_wallet_at and wallet_transaction_id columns to refunds.
+- Added user_wallets table.
+- Added wallet_transactions table.
+- Existing products, product stock, users, and order records are not deleted or reset.
+
+5. SAFETY NOTES
+- No product records were removed or compromised.
+- Product images and product data were preserved.
+- Use MIGRATION_OFFICIAL_REVISION_REFUND_WALLET_REVIEW.sql when updating an existing database.
+- Use database.sql for a fresh installation.

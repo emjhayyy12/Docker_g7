@@ -1,0 +1,28 @@
+LATEST UPDATE: Appointment Payment Method Same as Checkout
+
+This whole website ZIP includes the updated appointment system payment UI and database.
+
+Added/changed:
+1. Appointment payment form now follows checkout payment style:
+   - Payment Option: Online Payment
+   - Select Payment Method: GCash, Bank, Maya
+   - GCash fields: registered name and 11-digit number
+   - Bank fields: bank name and card number
+   - Maya fields: registered name and 11-digit number
+2. Free appointments do not show payment fields.
+3. Paid appointments validate payment details before booking is saved.
+4. Database is updated with:
+   - online_option
+   - bank_name
+   - payment_account_name
+   - payment_account_number
+   - payment_card_last4
+   - payment_reference
+   - payment_required
+   - payment_status
+   - appointment_payments table with VARCHAR payment_method
+5. config/database.php includes auto-repair for older databases.
+
+Best setup:
+- For a clean install, delete old database, create gtlights_g7_db, then import database.sql.
+- If you want to keep existing data, run MIGRATION_FIX_APPOINTMENT_CHECKOUT_PAYMENT.sql in phpMyAdmin.

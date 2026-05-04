@@ -1,0 +1,8 @@
+Final updates applied:
+- My Orders buttons now only show Track Order, Cancel Order, Order Received if Delivered, and Refund if Delivered.
+- Track Order page buttons now only show Print Receipt if Delivered and Message Admin.
+- Tracking details are vertical, newest-to-oldest, timestamp + description only, no stage titles.
+- Package / Order Details and Recipient Details remain on Track Order page.
+- User appointment timeslots are removed/blocked only when another appointment for that exact date/time is Approved, Confirmed, or Paid.
+- Database unique_open_slot constraint was removed so pending appointments do not block each other.
+- Added user refund request page and order received review page.

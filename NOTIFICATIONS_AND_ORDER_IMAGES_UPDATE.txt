@@ -1,0 +1,28 @@
+LATEST UPDATE INCLUDED
+
+1. Clickable Notifications
+- Notifications now open the correct page when clicked.
+- New customer message notification opens the admin order conversation directly.
+- New admin reply notification opens the customer order conversation directly.
+- Order update notification opens the order details page.
+- Appointment notification opens the appointment page.
+- Clicking a notification marks that specific notification as read.
+
+2. Order Product Images
+- My Orders now displays product image thumbnails beside the order code.
+- Order details and receipts still keep product image support.
+
+3. Database Update
+- database.sql is updated with notifications.link_url.
+- MIGRATION_FIX_CLICKABLE_NOTIFICATIONS_PRODUCT_IMAGES.sql is included for existing databases.
+- config/database.php also auto-checks and adds the missing link_url column if needed.
+
+Recommended clean setup:
+1. Drop old database gtlights_g7_db.
+2. Create new database gtlights_g7_db.
+3. Import database.sql.
+4. Run the website through XAMPP.
+
+If keeping old data:
+1. Import/run MIGRATION_FIX_CLICKABLE_NOTIFICATIONS_PRODUCT_IMAGES.sql.
+2. Refresh the website.

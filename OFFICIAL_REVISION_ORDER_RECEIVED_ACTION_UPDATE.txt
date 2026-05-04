@@ -1,0 +1,14 @@
+OFFICIAL REVISION - MY ORDERS ACTION UPDATE
+
+Added/Updated Features:
+1. Replaced the Message button in the My Orders action area with an Order Received button for delivered orders.
+2. Removed the separate Review button from My Orders to avoid duplicate actions.
+3. When the user clicks Order Received, the system opens the existing Order Received / Product Review page directly.
+4. Pending or cancellable orders still show Cancel when allowed.
+5. Track Order and Refund actions remain available based on the order status.
+
+Updated file:
+- my_orders.php
+
+Database update:
+- No database update required for this change.

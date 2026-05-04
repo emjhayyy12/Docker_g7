@@ -1,0 +1,15 @@
+OFFICIAL REVISION - CLEAN APPOINTMENT HISTORY LABEL REMOVED
+
+Additional feature/update applied:
+- Removed the "Clean Card View" label/button from the My Appointment History header.
+- Kept the cleaner card-style appointment history layout.
+- Retained confirmed-timeslot disabling logic and all previous official revision features.
+- No database update is required for this UI-only change.
+
+Included previous requested features:
+- Timeslot becomes unavailable once admin confirms a schedule for that same date and time.
+- My Appointment History uses a cleaner, neat card-style display.
+- Order Received redirects to review/feedback page.
+- Archive option for users who do not want to leave a review.
+- Cleaner My Orders action buttons and dropdown.
+- Message Admin remains available inside the Track Order / order details page.

@@ -1,0 +1,49 @@
+GT LIGHTS - APPOINTMENT PAYMENT FEATURES ADDED
+
+This whole website package now includes appointment payment handling.
+
+USER SIDE:
+- Appointment services are classified as Free or Paid.
+- Free services do not require payment:
+  * Free Lighting Consultation
+  * Product Demo / Site Visit
+  * Maintenance / Warranty Claim
+- Paid services require payment/deposit:
+  * Installation Service
+  * Professional Consultation
+  * Training / Workshop
+  * VIP Priority Booking
+- Paid bookings show service fee, deposit amount, invoice number, and payment status.
+- Users can enter payment method and payment reference.
+- Supported payment options in the system UI:
+  * GCash
+  * PayMaya
+  * Credit/Debit Card
+  * Bank Transfer
+- Users can submit payment reference after booking.
+
+ADMIN SIDE:
+- Admin appointment dashboard now shows payment status.
+- Admin can filter appointments by booking status and payment status.
+- Admin can validate payment.
+- If payment is validated as Paid, appointment becomes Confirmed.
+- If payment is Unpaid/Partial, appointment remains Awaiting Payment.
+- Admin still has approve/update, reschedule, reject, cancel, and complete controls.
+
+DATABASE UPDATED:
+- appointments table now includes:
+  * payment_required
+  * service_fee
+  * deposit_amount
+  * payment_status
+  * payment_method
+  * payment_reference
+  * invoice_no
+- new appointment_payments table added.
+- sample free appointment and sample paid appointment included.
+
+IMPORTANT NOTE:
+This package uses simulated payment reference handling for school/demo use. Real GCash, PayMaya, credit/debit card, or bank payment gateway requires official API credentials from the provider.
+
+NEW: Appointment payment UI now copies checkout payment method flow:
+Online Payment -> GCash / Bank / Maya with matching fields and validation.

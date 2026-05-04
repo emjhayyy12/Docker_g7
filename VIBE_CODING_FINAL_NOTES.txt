@@ -1,0 +1,12 @@
+VIBE CODING FINAL ZIP UPDATES
+
+Latest UI Rules Applied:
+1. My Orders action buttons only show Track Order, Cancel Order, and Refund when status is Delivered.
+2. Track Order / Order Details page only shows Print Receipt when Delivered and Message Admin.
+3. Tracking details are vertical, descending newest-to-oldest, and show description only with timestamp.
+4. Receipt layout remains hidden from screen and only prints when status is Delivered.
+5. User refund request page added: request_refund.php.
+6. Appointment quota uses maximum 2 persons per timeslot. Fully booked timeslots are blocked.
+7. Database updated with reschedule_requests table and migration file.
+
+Import database.sql for a fresh setup. For existing databases, run MIGRATION_VIBE_CODING_FINAL_UI_DATABASE.sql.

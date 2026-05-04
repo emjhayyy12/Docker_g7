@@ -1,0 +1,31 @@
+OFFICIAL REVISION - CONFIRMED TIMESLOT DISABLE + CLEAN APPOINTMENT HISTORY
+
+Additional features added:
+
+1. Confirmed Appointment Timeslot Blocking
+- Timeslots are now automatically disabled only after the admin confirms/approves/reschedules an appointment.
+- One confirmed user is allowed per date and timeslot.
+- The same time on a different day remains available.
+- Pending and awaiting-payment appointments do not block the timeslot yet.
+- Cancelled and rejected appointments do not block the timeslot.
+
+2. User Booking Timeslot Dropdown
+- The time dropdown now updates based on the selected date.
+- Available slots show as "Available".
+- Confirmed slots show as "Unavailable" and are disabled.
+- Added backend validation to prevent double-confirmed schedules even if the form is bypassed.
+
+3. Admin Appointment Protection
+- Admin cannot confirm an appointment if another user is already confirmed for the same date and time.
+- Admin payment validation also checks slot availability before changing the appointment to Confirmed.
+- Admin reschedule prevents choosing an already confirmed slot.
+
+4. Cleaner My Appointment History UI
+- Replaced the crowded table layout with clean card-style appointment records.
+- Appointment code, service, schedule, payment, status, and action buttons are now better aligned.
+- Added responsive layout for smaller screens.
+- Used clearer badges and smaller secondary text for a more professional interface.
+
+5. Database Status
+- No database structure update is required for this revision.
+- Existing appointments table and status values are used.

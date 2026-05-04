@@ -1,0 +1,9 @@
+name = "gtlights-g7"
+main = "src/index.js"
+compatibility_date = "2026-05-04"
+
+# Cloudflare deployment note:
+# This PHP/MySQL project is container-based. Use the Dockerfile for the PHP app.
+# docker-compose.yml is for local testing only.
+# For production, use an external MySQL/MariaDB database and set these secrets/vars:
+# DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD

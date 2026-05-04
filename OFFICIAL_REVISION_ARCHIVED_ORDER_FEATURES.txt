@@ -1,0 +1,19 @@
+OFFICIAL REVISION - ARCHIVED ORDER FEATURE
+
+Additional features added:
+1. Added Archived section in My Orders.
+2. Active Orders view now shows non-archived orders by default.
+3. Delivered orders still go to the review page when Order Received is clicked.
+4. Added Archive Without Review option on the Order Received / Product Review page.
+5. Added Archive Order option inside the More dropdown for delivered orders.
+6. When a user archives an order, it is automatically moved to the Archived section.
+7. Added database support using orders.archived_by_user and orders.archived_at.
+8. Added migration file: MIGRATION_ADD_USER_ORDER_ARCHIVE.sql.
+9. Existing order, refund, track order, and message admin logic remains unchanged.
+
+Database update:
+- orders.archived_by_user TINYINT(1) DEFAULT 0
+- orders.archived_at DATETIME NULL
+
+Note:
+The config/database.php file also auto-adds the new columns for older imported databases to avoid unknown-column errors.

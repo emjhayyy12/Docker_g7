@@ -1,0 +1,19 @@
+ORDER CANCELLATION + ADMIN REPORT + NOTIFICATIONS UPDATE
+
+Added features:
+1. Customer can cancel an order before it becomes Delivered or Cancelled.
+2. Cancellation requires a reason so admin can audit the activity.
+3. Cancelled orders automatically restore product stock.
+4. Admin receives a clickable notification when a customer cancels.
+5. Customer receives a notification after cancellation is completed.
+6. Admin has a Cancellation Reports page with search, month/year filter, product images, quantities, prices, totals, reason, cancelled by, and cancelled date.
+7. Notifications redirect to the correct page: cancellation report, order details, order chat, appointment page, or admin page.
+8. Database updated with cancellation fields and order_cancellation_logs table.
+
+Recommended clean setup:
+- Drop old database.
+- Create a new database.
+- Import database.sql from this ZIP.
+
+If updating an existing database:
+- Run MIGRATION_FIX_ORDER_CANCELLATION_REPORT_NOTIFICATIONS.sql in phpMyAdmin.

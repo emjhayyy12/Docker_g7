@@ -1,0 +1,23 @@
+ORDER STATUS + CANCELLED INDICATOR UPDATE
+
+Updated Features:
+1. Admin order status dropdown now matches the customer order tracker:
+   - Order Placed
+   - Seller is Preparing to Ship Your Order
+   - Shipped
+   - Out for Delivery
+   - Delivered
+
+2. Cancelled is no longer shown as a normal delivery progress step.
+
+3. Cancelled indicator appears only when the customer cancels an order.
+   - The order details page shows a red cancelled card.
+   - The cancellation reason appears if available.
+
+4. Admin cannot accidentally set Cancelled from the regular shipping status dropdown.
+   Customer cancellation still uses the cancellation system and cancellation report.
+
+Database Notes:
+- database.sql is included.
+- Existing databases should run MIGRATION_ADD_CANCELLATION_REASON_FIELD.sql if the cancellation_reason field is missing.
+- The system also includes auto database fix logic in config/database.php.
